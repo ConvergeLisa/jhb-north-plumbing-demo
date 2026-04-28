@@ -1,0 +1,63 @@
+:root {
+  --jhb-navy: #0b1f3a;
+  --jhb-navy-mid: #0f2a4d;
+  --jhb-navy-soft: #132f52;
+  --jhb-blue: #0c4a6e;
+  --jhb-electric: #0ea5e9;
+  --jhb-electric-bright: #38bdf8;
+  --jhb-electric-glow: rgba(14, 165, 233, 0.45);
+  --jhb-grey-bg: #f1f5f9;
+  --jhb-grey-muted: #e2e8f0;
+  --jhb-grey-border: #cbd5e1;
+  --jhb-text: #334155;
+  --jhb-text-heading: #0b1f3a;
+  --jhb-white: #ffffff;
+  --jhb-whatsapp: #25d366;
+  --jhb-shadow: 0 12px 40px rgba(11, 31, 58, 0.12);
+  --jhb-shadow-soft: 0 4px 20px rgba(11, 31, 58, 0.08);
+  --jhb-shadow-card: 0 2px 12px rgba(11, 31, 58, 0.06);
+  --jhb-radius: 14px;
+  --jhb-radius-lg: 20px;
+  --jhb-radius-xl: 24px;
+  --jhb-space-section: clamp(3.75rem, 7vw, 6.25rem);
+  --jhb-max: 1140px;
+  --jhb-header-h: 64px;
+  --jhb-mobile-dock: 64px;
+
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, Cantarell, "Noto Sans", sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--jhb-text);
+  background: var(--jhb-white);
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  text-align: initial;
+  min-height: 100svh;
+  border: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
