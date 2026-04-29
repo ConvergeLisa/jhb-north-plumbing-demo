@@ -17,15 +17,15 @@ import {
   Truck,
   Zap,
 } from "lucide-react";
-import bathroomImg from "./assets/bathroom.png";
-import burstGeyserImg from "./assets/burstgeyser.png";
-import commercialImg from "./assets/commercial.png";
-import heroPlumberImg from "./assets/hero-plumber.png";
-import leakImg from "./assets/leak.png";
-import newDevImg from "./assets/newdev.png";
-import vanImg from "./assets/van.png";
-import oldLogo from "./assets/Logo_old.jpg";
-import newLogo from "./assets/logo_new.png";
+import plumberImg from "@/assets/plumber.png";
+import leakImg from "@/assets/leak.png";
+import bathroomImg from "@/assets/bathroom.png";
+import commercialImg from "@/assets/commercial.png";
+import newDevImg from "@/assets/newdev.png";
+import vanImg from "@/assets/van.png";
+import burstGeyserImg from "@/assets/burstgeyser.png";
+import oldLogo from "@/assets/Logo_old.jpg";
+import newLogo from "@/assets/logo_new.png";
 import "./App.css";
 
 const TEL_DISPLAY = "011 675 2695";
@@ -51,7 +51,7 @@ const SERVICE_CATEGORIES = [
   {
     title: "Repairs & Maintenance",
     description: "Blocked drains, leaks, burst pipes, toilets, taps and ongoing facility upkeep for homes and businesses.",
-    coverImage: heroPlumberImg,
+    coverImage: plumberImg,
     coverAlt: "Professional plumber working on pipework and fittings",
   },
   {

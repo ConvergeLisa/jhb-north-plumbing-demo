@@ -503,7 +503,7 @@
   inset: 0;
   z-index: 0;
   background-color: var(--jhb-navy);
-  background-image: url("./assets/hero-plumber.png");
+  background-image: url("./assets/plumber.png");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: 68% 38%;
